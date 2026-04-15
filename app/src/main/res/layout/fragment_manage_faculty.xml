@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primaryDarkBlue"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Manage Faculty"
+        android:textColor="@color/gold"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAddFaculty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add New Faculty"
+        android:backgroundTint="@color/gold"
+        android:textColor="@color/primaryDarkBlue"
+        android:layout_marginBottom="16dp"
+        app:icon="@android:drawable/ic_input_add"
+        app:iconTint="@color/primaryDarkBlue"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvFaculty"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>

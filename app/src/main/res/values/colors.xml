@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryDarkBlue">#0D1B2A</color>
+    <color name="secondaryDarkBlue">#1B263B</color>
+    <color name="accentGold">#E0E1DD</color>
+    <color name="gold">#FFD700</color>
+    <color name="alertRed">#E63946</color>
+    <color name="cardBackground">#415A77</color>
+    <color name="textColorPrimary">#FFFFFF</color>
+    <color name="textColorSecondary">#A0A0A0</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

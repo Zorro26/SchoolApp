@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/student_nav"
+    app:startDestination="@id/nav_dashboard">
+
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.example.panhalavalley.ui.student.StudentDashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_student_dashboard" />
+
+    <fragment
+        android:id="@+id/nav_attendance"
+        android:name="com.example.panhalavalley.ui.student.AttendanceFragment"
+        android:label="Attendance"
+        tools:layout="@layout/fragment_student_attendance" />
+
+    <fragment
+        android:id="@+id/nav_messages"
+        android:name="com.example.panhalavalley.ui.student.MessagesFragment"
+        android:label="Messages"
+        tools:layout="@layout/fragment_student_messages" />
+
+    <fragment
+        android:id="@+id/nav_results"
+        android:name="com.example.panhalavalley.ui.student.ResultsFragment"
+        android:label="Exam Results"
+        tools:layout="@layout/fragment_student_results" />
+
+    <fragment
+        android:id="@+id/nav_fees"
+        android:name="com.example.panhalavalley.ui.student.FeesFragment"
+        android:label="Fee Status"
+        tools:layout="@layout/fragment_student_fees" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.example.panhalavalley.ui.student.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+</navigation>
